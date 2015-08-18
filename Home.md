@@ -5,3 +5,7 @@
 
 
 https://github.com/enaqx/awesome-react#scotchio-react-tutorials-series
+
+
+- https://christianalfoni.github.io/react-webpack-cookbook
+  - 用这本书学 webpack 的 helloworld ，非常爽
