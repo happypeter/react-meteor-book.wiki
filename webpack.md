@@ -114,3 +114,31 @@ https://github.com/happypeter/modern-book/issues/2
 ### webpack 基础知识学习
 
 https://github.com/happypeter/modern-book/issues/3
+
+
+### modern-book 自己一开始用的 webpack.config.js
+
+```js
+var path = require('path');
+var node_modules = path.resolve(__dirname, 'node_modules');
+
+config = {
+    entry: ['webpack/hot/dev-server', path.resolve(__dirname, 'app/main.js')],
+    output: {
+        path: path.resolve(__dirname, 'build'),
+        filename: 'bundle.js',
+    },
+    module: {
+        loaders: [{
+            test: /\.jsx?$/,
+            loader: 'babel'
+        },{
+          test: /\.scss$/,
+          loader: 'style!css!sass'
+        }
+        ]
+    }
+};
+
+module.exports = config;
+```
