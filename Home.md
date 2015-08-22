@@ -23,3 +23,8 @@ react + flux video https://egghead.io/lessons/react-development-environment-setu
 ### 使用 html5 push state 来在链接中去掉 
 
 issue#2
+
+
+# modern-book 中不用 webpack 了
+
+所有的 [[webpack]]相关内容都总结在这里。
