@@ -15,3 +15,6 @@ https://github.com/enaqx/awesome-react#scotchio-react-tutorials-series
 
 
 如果要引入 state 讲解：https://laracasts.com/series/do-you-react/episodes/5?autoplay=true 是最好的方式
+
+
+react + flux video https://egghead.io/lessons/react-development-environment-setup#/tab-transcript
