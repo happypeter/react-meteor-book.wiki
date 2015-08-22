@@ -9,3 +9,9 @@ https://github.com/enaqx/awesome-react#scotchio-react-tutorials-series
 
 - https://christianalfoni.github.io/react-webpack-cookbook
   - 用这本书学 webpack 的 helloworld ，非常爽
+
+
+- http://nerds.airbnb.com/isomorphic-javascript-future-web-apps/
+
+
+如果要引入 state 讲解：https://laracasts.com/series/do-you-react/episodes/5?autoplay=true 是最好的方式
