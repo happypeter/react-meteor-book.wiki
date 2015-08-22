@@ -18,3 +18,8 @@ https://github.com/enaqx/awesome-react#scotchio-react-tutorials-series
 
 
 react + flux video https://egghead.io/lessons/react-development-environment-setup#/tab-transcript
+
+
+### 使用 html5 push state 来在链接中去掉 
+
+issue#2
