@@ -1,4 +1,10 @@
+
+
 注意：webpack 本课程中暂时不用了，所以要把所有我总结的 webpack 相关技巧都总结到这一个文件之中。
+
+### 重回 webpack
+
+https://github.com/happypeter/modern-book/issues/21
 
 ### webpack 的介绍
 
