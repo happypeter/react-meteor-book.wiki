@@ -28,7 +28,7 @@ react 软件包中捆绑了一些所必需的工具，让 meteor 和 react 很�
 
 现在 react 软件包中还包含了 cosmos:browserify 但是版本比较低
 
-#### 在 React 组件中使用响应式 Meteor 数据
+#### 在 React 组件中使用反应式 Meteor 数据
 
 Meteor 中的许多数据资源都是 "反应式的" - 也就是说，当一些事情发生改变的时候，这些数据会借助 Meteor 中的 Tracker 库通知它们的消费者。这样的数据资源包括：
 
