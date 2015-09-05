@@ -24,21 +24,23 @@ react 软件包中捆绑了一些所必需的工具，让 meteor 和 react 很�
 
 * react-runtime: React 库本身
 * jsx: 编译器，把 jsx 语句转换成 js，支持 ES6 语法
-* react-meteor-data: 一个 React mixin，负责管获取 meteor 数据库或其它组件中的响应式数据（reactive resources）
+* react-meteor-data: 一个 React mixin，负责管获取 meteor 数据库或其它组件中的响应式数据（reactive resources
+
+现在 react 软件包中还包含了 cosmos:browserify 但是版本比较低
 
 #### 在 React 组件中使用响应式 Meteor 数据
 
-Meteor 中的许多数据资源都是 "响应式的" - 也就是说，当一些事情发生改变的时候，它们使用 Meteor 中的 Tracker 库通知数据消费者。这样的数据资源包括：
+Meteor 中的许多数据资源都是 "反应式的" - 也就是说，当一些事情发生改变的时候，这些数据会借助 Meteor 中的 Tracker 库通知它们的消费者。这样的数据资源包括：
 
 * Meteor.user() - 当前登录的用户
 * Mongo.Collection - 一个持久化的数据表，可以从客户端访问
-* ReactiveVar - 响应式地存储一个数据
+* ReactiveVar - 反应式地存储一个数据
 * 许多 Atmosphere 中的软件包提供的其它数据，如 geolocation
 
 react-meteor-data 软件包中包含了一个名为 ReactMeteorData 的 React mixin，一旦你把它添加到 React 组件中后，
 就可以在组件中定义一个名为 getMeteorData 的方法。
 
-在 getMeteorData 方法中，你可以访问所有的 Meteor 响应式数据资源（reactive data source）, 还有
+在 getMeteorData 方法中，你可以访问所有的 Meteor 反应式数据资源（reactive data source）, 还有
 this.props 和 this.state 数据。当访问的数据发生改变的时候，随之 getMeteorData 方法会自动重新运行。
 getMeteorData 方法的返回数据必须是一个对象，并且这个对象的属性会被复制到组件的 this.data 中。
 你可以从组件的 render() 方法中访问 this.data 来使用这些数据。
@@ -63,11 +65,9 @@ Meteor.subscribe 方法的参数可以由 this.props 和 this.state 数据决定
 meteor add meteorhacks:npm cosmos:browserify
 ```
 
-软件包安装完毕之后，在命令行运行 `meteor` 命令，初始化对 node 软件包的支持。这时会在项目根目录下创建一个 packages/ 的目录，这个目录下将存放 NPM 相关依赖。
+软件包安装完毕之后，在命令行运行 `meteor` 命令，初始化对 node 软件包的支持。这时会在项目根目录下出现一个 packages 目录，将存放 NPM 相关依赖，还有一个 packages.json 文件。
 
-第二步是添加要安装的 npm 软件包信息到 packages.json 文件
-
-在项目根目录下面创建一个名为 packages.json 的文件，打开文件，添加下面几行代码：
+第二步是添加要安装的 npm 软件包信息到 packages.json 文件，打开文件，添加下面几行代码：
 
 ```js
 {
