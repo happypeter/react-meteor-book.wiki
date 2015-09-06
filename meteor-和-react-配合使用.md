@@ -26,7 +26,7 @@ react 软件包中捆绑了一些所必需的工具，让 meteor 和 react 很�
 * jsx: 编译器，把 jsx 语句转换成 js，支持 ES6 语法
 * react-meteor-data: 一个 React mixin，负责管获取 meteor 数据库或其它组件中的响应式数据（reactive resources
 
-现在 react 软件包中还包含了 cosmos:browserify 但是版本比较低
+现在 react 软件包中还包含了 cosmos:browserify 但是仍然要手动安装
 
 #### 在 React 组件中使用反应式 Meteor 数据
 
