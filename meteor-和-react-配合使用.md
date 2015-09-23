@@ -28,13 +28,13 @@ react 软件包中捆绑了一些所必需的工具，让 meteor 和 react 很�
 
 现在 react 软件包中还包含了 cosmos:browserify 但是仍然要手动安装
 
-#### 在 React 组件中使用反应式 Meteor 数据
+#### 在 React 组件中使用响应式 Meteor 数据
 
-Meteor 中的许多数据资源都是 "反应式的" - 也就是说，当一些事情发生改变的时候，这些数据会借助 Meteor 中的 Tracker 库通知它们的消费者。这样的数据资源包括：
+Meteor 中的许多数据资源都是 "响应式的" - 也就是说，当一些事情发生改变的时候，这些数据会借助 Meteor 中的 Tracker 库通知它们的消费者。这样的数据资源包括：
 
 * Meteor.user() - 当前登录的用户
 * Mongo.Collection - 一个持久化的数据表，可以从客户端访问
-* ReactiveVar - 反应式地存储一个数据
+* ReactiveVar - 响应式地存储一个数据
 * 许多 Atmosphere 中的软件包提供的其它数据，如 geolocation
 
 react-meteor-data 软件包中包含了一个名为 ReactMeteorData 的 React mixin，一旦你把它添加到 React 组件中后，
