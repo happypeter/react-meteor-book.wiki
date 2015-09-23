@@ -40,7 +40,7 @@ Meteor 中的许多数据资源都是 "响应式的" - 也就是说，当一些�
 react-meteor-data 软件包中包含了一个名为 ReactMeteorData 的 React mixin，一旦你把它添加到 React 组件中后，
 就可以在组件中定义一个名为 getMeteorData 的方法。
 
-在 getMeteorData 方法中，你可以访问所有的 Meteor 反应式数据资源（reactive data source）, 还有
+在 getMeteorData 方法中，你可以访问所有的 Meteor 响应式数据资源（reactive data source）, 还有
 this.props 和 this.state 数据。当访问的数据发生改变的时候，随之 getMeteorData 方法会自动重新运行。
 getMeteorData 方法的返回数据必须是一个对象，并且这个对象的属性会被复制到组件的 this.data 中。
 你可以从组件的 render() 方法中访问 this.data 来使用这些数据。
