@@ -3,6 +3,11 @@
 >React 的组件就像是一个函数，它的参数就是属性或状态，函数返回的值就是用户界面 ” - Michael Jackson 。
 
 
+### react+meteor 的 demo
+
+https://www.youtube.com/watch?v=RpQTPWvD6HA
+https://github.com/kevinharvey/the-questionator
+
 
 https://github.com/enaqx/awesome-react#scotchio-react-tutorials-series
 
