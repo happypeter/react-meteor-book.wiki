@@ -1,3 +1,5 @@
+https://github.com/TelescopeJS/Telescope 可能是 star 数目最多的 meteor app 了
+
 最初好多视频的讨论帖：https://github.com/happypeter/haoduoshipin/issues/360
 
 >React 的组件就像是一个函数，它的参数就是属性或状态，函数返回的值就是用户界面 ” - Michael Jackson 。
